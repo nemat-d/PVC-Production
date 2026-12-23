@@ -1,0 +1,4 @@
+PyQt5==5.15.9
+Flask>=3.0,<4
+requests>=2.31
+jdatetime>=4.1

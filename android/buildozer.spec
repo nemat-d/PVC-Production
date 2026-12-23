@@ -12,7 +12,6 @@ android.permissions = INTERNET,ACCESS_NETWORK_STATE
 android.api = 33
 android.sdk_path = /home/runner/.buildozer/android/platform/android-sdk
 android.skip_update = True
-android.skip_update = False
 android.accept_sdk_license = True
 android.minapi = 23
 android.archs = arm64-v8a, armeabi-v7a

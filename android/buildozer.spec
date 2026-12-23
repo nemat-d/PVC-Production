@@ -13,7 +13,7 @@ android.api = 33
 android.sdk_path = /home/runner/.buildozer/android/platform/android-sdk
 android.skip_update = True
 android.accept_sdk_license = True
-android.minapi = 23
+android.minapi = 24
 android.archs = arm64-v8a, armeabi-v7a
 
 [buildozer]

@@ -10,6 +10,7 @@ orientation = portrait
 fullscreen = 0
 android.permissions = INTERNET,ACCESS_NETWORK_STATE
 android.api = 33
+android.skip_update = True
 android.minapi = 23
 android.archs = arm64-v8a, armeabi-v7a
 
